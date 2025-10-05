@@ -1,0 +1,14 @@
+<div class="login-container">
+  <h1 class="logo">Virtual Dress Try-On</h1>
+  <div class="login-card">
+    <h2>Create Account</h2>
+    <label>Email</label>
+    <input type="email" [(ngModel)]="email" placeholder="Enter your email" />
+    <label>Password</label>
+    <input type="password" [(ngModel)]="password" placeholder="Enter password" />
+    <label>Confirm Password</label>
+    <input type="password" [(ngModel)]="confirmPassword" placeholder="Confirm password" />
+    <button class="login-btn" (click)="signup()">Sign Up</button>
+    <p class="signup-text">Already have an account? <a routerLink="/login">Login</a></p>
+  </div>
+</div>
